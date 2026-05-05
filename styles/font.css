@@ -1,0 +1,26 @@
+@font-face {
+    font-family: "PlayrairDisplay";
+    src: url(../fonts/PlayfairDisplay-Medium.ttf);
+    font-weight: 400;
+}
+
+
+@font-face {
+    font-family: "PlayrairDisplay";
+    src: url(../fonts/PlayfairDisplay-Regular.ttf);
+    font-weight: 400;
+}
+
+
+@font-face {
+    font-family: "Roboto_Condensed";
+    src: url(../fonts/Roboto_Condensed-Medium.ttf);
+    font-weight: 400;
+}
+
+
+@font-face {
+    font-family: "Roboto_Condensed";
+    src: url(../fonts/Roboto_Condensed-Regular.ttf);
+    font-weight: 400;
+}
